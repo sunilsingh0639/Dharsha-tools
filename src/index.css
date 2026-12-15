@@ -10,12 +10,12 @@
   --color-slate: #F8FAFC;
   --font-heading: 'Space Grotesk', sans-serif;
   --font-body: 'Inter', sans-serif;
-  --font-mono: 'JetBrains Mono', monospace;
+  --font-mono: 'JetBrains Mono', monospace; 
 }
 
 * { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; } 
 
 body {
   font-family: var(--font-body);
@@ -24,7 +24,7 @@ body {
   margin: 0;
 }
 
-.font-heading { font-family: var(--font-heading); }
+.font-heading { font-family: var(--font-heading); } 
 .font-mono { font-family: var(--font-mono); }
 
 /* Blueprint grid background */

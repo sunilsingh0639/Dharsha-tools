@@ -9,16 +9,22 @@ export const CONTACT = {
   mapUrl: 'https://maps.google.com/?q=Sodala,Jaipur,Rajasthan',
 };
 
-export const FILTER_CATEGORIES = [
-  { id: 'all', label: 'All (19)' },
-  { id: 'spiral', label: 'Spiral Endmills' },
-  { id: 'ballnose', label: 'Ballnose & 3D' },
-  { id: 'tct', label: 'TCT & Straight' },
-  { id: 'dlc', label: 'DLC Coated' },
-  { id: 'specialty', label: 'Specialty & Engraving' },
+export const STATS = [
+  { val: 19,    suffix: '',   label: 'Tool Categories',    icon: 'grid' },
+  { val: 200,   suffix: '+',  label: 'Size Combinations',  icon: 'ruler' },
+  { val: 5000,  suffix: '+',  label: 'Tools in Stock',     icon: 'package' },
+  { val: 8,     suffix: '+',  label: 'Years Experience',   icon: 'award' },
 ];
 
-// sizes format: "Ø × FL × OAL" or as labeled
+export const FILTER_CATEGORIES = [
+  { id: 'all',      label: 'All (19)' },
+  { id: 'spiral',   label: 'Spiral Endmills' },
+  { id: 'ballnose', label: 'Ballnose & 3D' },
+  { id: 'tct',      label: 'TCT & Straight' },
+  { id: 'dlc',      label: 'DLC Coated' },
+  { id: 'specialty',label: 'Specialty & Engraving' },
+];
+
 export const CATALOG = [
   {
     id: 1,
@@ -28,11 +34,8 @@ export const CATALOG = [
     coating: ['Uncoated'],
     applications: ['MDF', 'Plywood', 'Acrylic', 'PVC', 'Aluminium Composite'],
     color: '#C87D55',
-    sizes: [
-      'Ø3 × 15 × 38', 'Ø4 × 25 × 50',
-      'Ø6 × 25 × 50', 'Ø6 × 40 × 75',
-      'Ø8 × 33 × 60', 'Ø8 × 40 × 75',
-    ],
+    accentGrad: 'from-[#C87D55]/30 to-[#8B5E3C]/10',
+    sizes: ['Ø3 × 15 × 38','Ø4 × 25 × 50','Ø6 × 25 × 50','Ø6 × 40 × 75','Ø8 × 33 × 60','Ø8 × 40 × 75'],
   },
   {
     id: 2,
@@ -42,12 +45,13 @@ export const CATALOG = [
     coating: ['TCT'],
     applications: ['Wood', 'MDF', 'Plywood', 'Hardwood', 'Laminates'],
     color: '#4A90D9',
+    accentGrad: 'from-[#4A90D9]/30 to-[#1a5fa0]/10',
     sizes: [
       'Ø2 × 6 × 8',
-      'Ø3 × 8 × 12', 'Ø3 × 8 × 15', 'Ø3 × 8 × 18',
-      'Ø4 × 8 × 12', 'Ø4 × 8 × 15', 'Ø4 × 8 × 20', 'Ø4 × 8 × 22', 'Ø4 × 8 × 25', 'Ø4 × 8 × 28',
-      'Ø6 × 8 × 20', 'Ø6 × 12 × 25', 'Ø6 × 12 × 28',
-      'Ø8 × 12 × 25', 'Ø8 × 12 × 28',
+      'Ø3 × 8 × 12','Ø3 × 8 × 15','Ø3 × 8 × 18',
+      'Ø4 × 8 × 12','Ø4 × 8 × 15','Ø4 × 8 × 20','Ø4 × 8 × 22','Ø4 × 8 × 25','Ø4 × 8 × 28',
+      'Ø6 × 8 × 20','Ø6 × 12 × 25','Ø6 × 12 × 28',
+      'Ø8 × 12 × 25','Ø8 × 12 × 28',
     ],
   },
   {
@@ -58,14 +62,15 @@ export const CATALOG = [
     coating: ['Copper Coated'],
     applications: ['MDF', 'Wood', 'Acrylic', 'PVC', 'Aluminium', 'Plywood'],
     color: '#C87D55',
+    accentGrad: 'from-[#C87D55]/30 to-[#8B5E3C]/10',
     sizes: [
-      'Ø3 × 15 × 38', 'Ø3 × 17 × 38',
-      'Ø4 × 15 × 38', 'Ø4 × 22 × 50', 'Ø4 × 25 × 50',
-      'Ø5 × 22 × 50', 'Ø5 × 25 × 50',
-      'Ø6 × 15 × 50', 'Ø6 × 25 × 50', 'Ø6 × 35 × 75', 'Ø6 × 40 × 75',
-      'Ø8 × 25 × 60', 'Ø8 × 33 × 60', 'Ø8 × 40 × 75', 'Ø8 × 50 × 100',
-      'Ø10 × 35 × 75', 'Ø10 × 50 × 100',
-      'Ø12 × 35 × 75', 'Ø12 × 50 × 100', 'Ø12 × 75 × 150',
+      'Ø3 × 15 × 38','Ø3 × 17 × 38',
+      'Ø4 × 15 × 38','Ø4 × 22 × 50','Ø4 × 25 × 50',
+      'Ø5 × 22 × 50','Ø5 × 25 × 50',
+      'Ø6 × 15 × 50','Ø6 × 25 × 50','Ø6 × 35 × 75','Ø6 × 40 × 75',
+      'Ø8 × 25 × 60','Ø8 × 33 × 60','Ø8 × 40 × 75','Ø8 × 50 × 100',
+      'Ø10 × 35 × 75','Ø10 × 50 × 100',
+      'Ø12 × 35 × 75','Ø12 × 50 × 100','Ø12 × 75 × 150',
     ],
   },
   {
@@ -76,14 +81,15 @@ export const CATALOG = [
     coating: ['Copper Coated'],
     applications: ['3D Carving', 'Moulds', 'Wood', 'MDF', 'Acrylic'],
     color: '#C87D55',
+    accentGrad: 'from-[#C87D55]/30 to-[#8B5E3C]/10',
     sizes: [
-      'Ø3 × 15 × 38', 'Ø3 × 17 × 38',
-      'Ø4 × 15 × 38', 'Ø4 × 22 × 50', 'Ø4 × 25 × 50',
-      'Ø5 × 22 × 50', 'Ø5 × 25 × 50',
-      'Ø6 × 15 × 50', 'Ø6 × 25 × 50', 'Ø6 × 35 × 75', 'Ø6 × 40 × 75',
-      'Ø8 × 25 × 60', 'Ø8 × 33 × 60', 'Ø8 × 40 × 75', 'Ø8 × 50 × 100',
-      'Ø10 × 35 × 75', 'Ø10 × 50 × 100',
-      'Ø12 × 35 × 75', 'Ø12 × 50 × 100', 'Ø12 × 75 × 150',
+      'Ø3 × 15 × 38','Ø3 × 17 × 38',
+      'Ø4 × 15 × 38','Ø4 × 22 × 50','Ø4 × 25 × 50',
+      'Ø5 × 22 × 50','Ø5 × 25 × 50',
+      'Ø6 × 15 × 50','Ø6 × 25 × 50','Ø6 × 35 × 75','Ø6 × 40 × 75',
+      'Ø8 × 25 × 60','Ø8 × 33 × 60','Ø8 × 40 × 75','Ø8 × 50 × 100',
+      'Ø10 × 35 × 75','Ø10 × 50 × 100',
+      'Ø12 × 35 × 75','Ø12 × 50 × 100','Ø12 × 75 × 150',
     ],
   },
   {
@@ -94,14 +100,15 @@ export const CATALOG = [
     coating: ['Uncoated'],
     applications: ['Solid Wood', 'MDF', 'Plywood', 'Hardwood', 'Softwood'],
     color: '#6B8E5A',
+    accentGrad: 'from-[#6B8E5A]/30 to-[#3d5c2e]/10',
     sizes: [
-      'Ø3 × 15 × 38', 'Ø3 × 17 × 38',
-      'Ø4 × 15 × 38', 'Ø4 × 22 × 50',
+      'Ø3 × 15 × 38','Ø3 × 17 × 38',
+      'Ø4 × 15 × 38','Ø4 × 22 × 50',
       'Ø5 × 22 × 50',
-      'Ø6 × 15 × 50', 'Ø6 × 25 × 50', 'Ø6 × 35 × 75',
-      'Ø8 × 25 × 60', 'Ø8 × 33 × 60', 'Ø8 × 40 × 75',
+      'Ø6 × 15 × 50','Ø6 × 25 × 50','Ø6 × 35 × 75',
+      'Ø8 × 25 × 60','Ø8 × 33 × 60','Ø8 × 40 × 75',
       'Ø10 × 35 × 75',
-      'Ø12 × 35 × 75', 'Ø12 × 50 × 100', 'Ø12 × 75 × 150',
+      'Ø12 × 35 × 75','Ø12 × 50 × 100','Ø12 × 75 × 150',
     ],
   },
   {
@@ -112,14 +119,15 @@ export const CATALOG = [
     coating: ['Uncoated'],
     applications: ['Acrylic', 'Aluminium', 'PVC', 'Brass', 'Copper'],
     color: '#8899AA',
+    accentGrad: 'from-[#8899AA]/30 to-[#556677]/10',
     sizes: [
-      'Ø3 × 15 × 38', 'Ø3 × 17 × 38',
-      'Ø4 × 22 × 50', 'Ø4 × 25 × 50',
+      'Ø3 × 15 × 38','Ø3 × 17 × 38',
+      'Ø4 × 22 × 50','Ø4 × 25 × 50',
       'Ø5 × 22 × 50',
-      'Ø6 × 25 × 50', 'Ø6 × 35 × 75',
-      'Ø8 × 33 × 60', 'Ø8 × 40 × 75',
+      'Ø6 × 25 × 50','Ø6 × 35 × 75',
+      'Ø8 × 33 × 60','Ø8 × 40 × 75',
       'Ø10 × 35 × 75',
-      'Ø12 × 50 × 100', 'Ø12 × 75 × 150',
+      'Ø12 × 50 × 100','Ø12 × 75 × 150',
     ],
   },
   {
@@ -130,14 +138,15 @@ export const CATALOG = [
     coating: ['Uncoated'],
     applications: ['3D Carving', 'Moulds', 'Acrylic', 'Aluminium', 'Brass'],
     color: '#8899AA',
+    accentGrad: 'from-[#8899AA]/30 to-[#556677]/10',
     sizes: [
-      'Ø3 × 15 × 38', 'Ø3 × 17 × 38',
-      'Ø4 × 22 × 50', 'Ø4 × 25 × 50',
+      'Ø3 × 15 × 38','Ø3 × 17 × 38',
+      'Ø4 × 22 × 50','Ø4 × 25 × 50',
       'Ø5 × 22 × 50',
-      'Ø6 × 25 × 50', 'Ø6 × 35 × 75',
-      'Ø8 × 33 × 60', 'Ø8 × 40 × 75',
+      'Ø6 × 25 × 50','Ø6 × 35 × 75',
+      'Ø8 × 33 × 60','Ø8 × 40 × 75',
       'Ø10 × 35 × 75',
-      'Ø12 × 50 × 100', 'Ø12 × 75 × 150',
+      'Ø12 × 50 × 100','Ø12 × 75 × 150',
     ],
   },
   {
@@ -148,12 +157,8 @@ export const CATALOG = [
     coating: ['Copper Coated'],
     applications: ['Aluminium', 'Brass', 'Copper', 'Mild Steel', 'Acrylic'],
     color: '#C87D55',
-    sizes: [
-      'Ø4 × 22 × 50',
-      'Ø5 × 22 × 50',
-      'Ø6 × 25 × 50', 'Ø6 × 35 × 75',
-      'Ø8 × 33 × 60', 'Ø8 × 40 × 75',
-    ],
+    accentGrad: 'from-[#C87D55]/30 to-[#8B5E3C]/10',
+    sizes: ['Ø4 × 22 × 50','Ø5 × 22 × 50','Ø6 × 25 × 50','Ø6 × 35 × 75','Ø8 × 33 × 60','Ø8 × 40 × 75'],
   },
   {
     id: 9,
@@ -163,12 +168,8 @@ export const CATALOG = [
     coating: ['Uncoated'],
     applications: ['3D Carving', 'Moulds', 'Aluminium', 'Brass', 'Steel'],
     color: '#8899AA',
-    sizes: [
-      'Ø4 × 22 × 50',
-      'Ø5 × 22 × 50',
-      'Ø6 × 22 × 50',
-      'Ø8 × 33 × 60',
-    ],
+    accentGrad: 'from-[#8899AA]/30 to-[#556677]/10',
+    sizes: ['Ø4 × 22 × 50','Ø5 × 22 × 50','Ø6 × 22 × 50','Ø8 × 33 × 60'],
   },
   {
     id: 10,
@@ -178,12 +179,8 @@ export const CATALOG = [
     coating: ['Copper Coated'],
     applications: ['3D Carving', 'Moulds', 'Aluminium', 'Brass', 'Steel'],
     color: '#C87D55',
-    sizes: [
-      'Ø4 × 22 × 50',
-      'Ø5 × 22 × 50',
-      'Ø6 × 22 × 50',
-      'Ø8 × 33 × 60',
-    ],
+    accentGrad: 'from-[#C87D55]/30 to-[#8B5E3C]/10',
+    sizes: ['Ø4 × 22 × 50','Ø5 × 22 × 50','Ø6 × 22 × 50','Ø8 × 33 × 60'],
   },
   {
     id: 11,
@@ -193,14 +190,15 @@ export const CATALOG = [
     coating: ['Uncoated'],
     applications: ['Acrylic', 'PVC', 'Foam', 'Soft Plastics', 'Aluminium'],
     color: '#8899AA',
+    accentGrad: 'from-[#8899AA]/30 to-[#556677]/10',
     sizes: [
       'Ø2 × 10 × 38 SH3',
-      'Ø3 × 15 × 38', 'Ø3 × 17 × 38', 'Ø3 × 22 × 50',
-      'Ø4 × 15 × 38', 'Ø4 × 22 × 50', 'Ø4 × 25 × 50',
+      'Ø3 × 15 × 38','Ø3 × 17 × 38','Ø3 × 22 × 50',
+      'Ø4 × 15 × 38','Ø4 × 22 × 50','Ø4 × 25 × 50',
       'Ø5 × 22 × 50',
-      'Ø6 × 25 × 50', 'Ø6 × 35 × 75',
+      'Ø6 × 25 × 50','Ø6 × 35 × 75',
       'Ø8 × 33 × 60',
-      'Ø10 × 35 × 75', 'Ø10 × 40 × 80',
+      'Ø10 × 35 × 75','Ø10 × 40 × 80',
     ],
   },
   {
@@ -211,6 +209,7 @@ export const CATALOG = [
     coating: ['Uncoated'],
     applications: ['Jewellery', 'Fine Engraving', 'Gold', 'Silver', 'Brass', 'Acrylic'],
     color: '#D4AF37',
+    accentGrad: 'from-[#D4AF37]/30 to-[#9a7d1a]/10',
     sizes: [
       'Tip 0.1 × FL 20 × SH 3 × OAL 50',
       'Tip 0.1 × FL 22 × SH 4 × OAL 50',
@@ -227,27 +226,24 @@ export const CATALOG = [
     coating: ['Uncoated', 'Copper Coated'],
     applications: ['3D Carving', 'Fine Detail', 'Moulds', 'Wood', 'MDF', 'Acrylic'],
     color: '#C87D55',
+    accentGrad: 'from-[#C87D55]/30 to-[#8B5E3C]/10',
     sizes: [
-      // Shank Ø6
-      'SH6 Tip0.5 × 25 × 50', 'SH6 Tip1.0 × 25 × 50', 'SH6 Tip1.5 × 25 × 50',
-      'SH6 Tip2.0 × 25 × 50', 'SH6 Tip2.5 × 25 × 50', 'SH6 Tip3.0 × 25 × 50',
-      'SH6 Tip3.5 × 25 × 50', 'SH6 Tip4.0 × 25 × 50', 'SH6 Tip4.5 × 25 × 50',
-      'SH6 Tip5.0 × 25 × 50', 'SH6 Tip5.5 × 25 × 50', 'SH6 Tip6.0 × 25 × 50',
+      'SH6 Tip0.5 × 25 × 50','SH6 Tip1.0 × 25 × 50','SH6 Tip1.5 × 25 × 50',
+      'SH6 Tip2.0 × 25 × 50','SH6 Tip2.5 × 25 × 50','SH6 Tip3.0 × 25 × 50',
+      'SH6 Tip3.5 × 25 × 50','SH6 Tip4.0 × 25 × 50','SH6 Tip4.5 × 25 × 50',
+      'SH6 Tip5.0 × 25 × 50','SH6 Tip5.5 × 25 × 50','SH6 Tip6.0 × 25 × 50',
       'SH6 Tip6.5 × 25 × 50',
-      // Shank Ø8
-      'SH8 Tip0.5 × 25 × 50', 'SH8 Tip1.0 × 25 × 50', 'SH8 Tip1.5 × 25 × 50',
-      'SH8 Tip2.0 × 25 × 50', 'SH8 Tip2.5 × 25 × 50', 'SH8 Tip3.0 × 25 × 50',
-      'SH8 Tip3.5 × 25 × 50', 'SH8 Tip4.0 × 25 × 50', 'SH8 Tip4.5 × 25 × 50',
-      'SH8 Tip5.0 × 25 × 50', 'SH8 Tip5.5 × 25 × 50', 'SH8 Tip6.0 × 25 × 50',
+      'SH8 Tip0.5 × 25 × 50','SH8 Tip1.0 × 25 × 50','SH8 Tip1.5 × 25 × 50',
+      'SH8 Tip2.0 × 25 × 50','SH8 Tip2.5 × 25 × 50','SH8 Tip3.0 × 25 × 50',
+      'SH8 Tip3.5 × 25 × 50','SH8 Tip4.0 × 25 × 50','SH8 Tip4.5 × 25 × 50',
+      'SH8 Tip5.0 × 25 × 50','SH8 Tip5.5 × 25 × 50','SH8 Tip6.0 × 25 × 50',
       'SH8 Tip6.5 × 25 × 50',
-      // Shank Ø10
-      'SH10 Tip1.0 × 25 × 50', 'SH10 Tip2.0 × 25 × 50', 'SH10 Tip3.0 × 25 × 50',
-      'SH10 Tip4.0 × 25 × 50', 'SH10 Tip5.0 × 25 × 50', 'SH10 Tip6.0 × 25 × 50',
-      'SH10 Tip7.0 × 25 × 50', 'SH10 Tip8.0 × 25 × 50',
-      // Extra
-      'SH6 Tip1.0 × 35 × 75', 'SH6 Tip2.0 × 35 × 75', 'SH8 Tip1.0 × 35 × 75',
-      'SH8 Tip2.0 × 35 × 75', 'SH8 Tip3.0 × 35 × 75', 'SH8 Tip4.0 × 35 × 75',
-      'SH10 Tip2.0 × 35 × 75', 'SH10 Tip4.0 × 35 × 75', 'SH10 Tip6.0 × 35 × 75',
+      'SH10 Tip1.0 × 25 × 50','SH10 Tip2.0 × 25 × 50','SH10 Tip3.0 × 25 × 50',
+      'SH10 Tip4.0 × 25 × 50','SH10 Tip5.0 × 25 × 50','SH10 Tip6.0 × 25 × 50',
+      'SH10 Tip7.0 × 25 × 50','SH10 Tip8.0 × 25 × 50',
+      'SH6 Tip1.0 × 35 × 75','SH6 Tip2.0 × 35 × 75',
+      'SH8 Tip1.0 × 35 × 75','SH8 Tip2.0 × 35 × 75','SH8 Tip3.0 × 35 × 75','SH8 Tip4.0 × 35 × 75',
+      'SH10 Tip2.0 × 35 × 75','SH10 Tip4.0 × 35 × 75','SH10 Tip6.0 × 35 × 75',
     ],
   },
   {
@@ -258,11 +254,8 @@ export const CATALOG = [
     coating: ['Uncoated', 'Copper Coated'],
     applications: ['3D Carving', 'Fine Detail', 'Moulds', 'Aluminium'],
     color: '#C87D55',
-    sizes: [
-      'SH6 Tip3 × 25 × 50',
-      'SH6 Tip4 × 25 × 50',
-      'SH6 Tip5 × 25 × 50',
-    ],
+    accentGrad: 'from-[#C87D55]/30 to-[#8B5E3C]/10',
+    sizes: ['SH6 Tip3 × 25 × 50','SH6 Tip4 × 25 × 50','SH6 Tip5 × 25 × 50'],
   },
   {
     id: 15,
@@ -272,12 +265,8 @@ export const CATALOG = [
     coating: ['Uncoated'],
     applications: ['Plywood', 'Laminates', 'MDF', 'Composite Panels', 'Double-sided Boards'],
     color: '#7B68EE',
-    sizes: [
-      'Ø4 × 25 × 50',
-      'Ø5 × 25 × 50',
-      'Ø6 × 25 × 50',
-      'Ø8 × 33 × 60',
-    ],
+    accentGrad: 'from-[#7B68EE]/30 to-[#4a3aaa]/10',
+    sizes: ['Ø4 × 25 × 50','Ø5 × 25 × 50','Ø6 × 25 × 50','Ø8 × 33 × 60'],
   },
   {
     id: 16,
@@ -287,14 +276,8 @@ export const CATALOG = [
     coating: ['TCT'],
     applications: ['Hardwood', 'MDF', 'Plywood', 'Laminates', 'Solid Wood'],
     color: '#4A90D9',
-    sizes: [
-      'Ø4 × 15 × SH4',
-      'Ø5 × 18 × SH5',
-      'Ø6 × 20 × SH6',
-      'Ø6 × 25 × SH6',
-      'Ø8 × 25 × SH8',
-      'Ø8 × 33 × SH8',
-    ],
+    accentGrad: 'from-[#4A90D9]/30 to-[#1a5fa0]/10',
+    sizes: ['Ø4 × 15 × SH4','Ø5 × 18 × SH5','Ø6 × 20 × SH6','Ø6 × 25 × SH6','Ø8 × 25 × SH8','Ø8 × 33 × SH8'],
   },
   {
     id: 17,
@@ -304,13 +287,8 @@ export const CATALOG = [
     coating: ['DLC Coated'],
     applications: ['Aluminium', 'Brass', 'Copper', 'Graphite', 'Carbon Fibre'],
     color: '#6A5ACD',
-    sizes: [
-      'Ø3 × 15 × 38',
-      'Ø4 × 22 × 50',
-      'Ø5 × 22 × 50',
-      'Ø6 × 25 × 50',
-      'Ø8 × 33 × 60',
-    ],
+    accentGrad: 'from-[#4D41D6]/30 to-[#00C6FF]/10',
+    sizes: ['Ø3 × 15 × 38','Ø4 × 22 × 50','Ø5 × 22 × 50','Ø6 × 25 × 50','Ø8 × 33 × 60'],
   },
   {
     id: 18,
@@ -320,14 +298,8 @@ export const CATALOG = [
     coating: ['DLC Coated'],
     applications: ['Aluminium', 'Brass', 'Copper', 'Graphite', 'Carbon Fibre'],
     color: '#6A5ACD',
-    sizes: [
-      'Ø3 × 15 × 38',
-      'Ø4 × 22 × 50',
-      'Ø5 × 22 × 50',
-      'Ø6 × 25 × 50',
-      'Ø8 × 33 × 60',
-      'Ø10 × 35 × 75',
-    ],
+    accentGrad: 'from-[#4D41D6]/30 to-[#00C6FF]/10',
+    sizes: ['Ø3 × 15 × 38','Ø4 × 22 × 50','Ø5 × 22 × 50','Ø6 × 25 × 50','Ø8 × 33 × 60','Ø10 × 35 × 75'],
   },
   {
     id: 19,
@@ -337,47 +309,48 @@ export const CATALOG = [
     coating: ['DLC Coated'],
     applications: ['Acrylic', 'PVC', 'Aluminium', 'Foam', 'Carbon Fibre'],
     color: '#6A5ACD',
-    sizes: [
-      'Ø3 × 15 × 38',
-      'Ø4 × 22 × 50',
-      'Ø5 × 22 × 50',
-      'Ø6 × 25 × 50',
-      'Ø8 × 33 × 60',
-      'Ø10 × 35 × 75',
-    ],
+    accentGrad: 'from-[#4D41D6]/30 to-[#00C6FF]/10',
+    sizes: ['Ø3 × 15 × 38','Ø4 × 22 × 50','Ø5 × 22 × 50','Ø6 × 25 × 50','Ø8 × 33 × 60','Ø10 × 35 × 75'],
   },
 ];
 
 export const TOOL_FINDER = [
-  { material: 'Wood & MDF', bestTool: '2F Spiral Copper Coated Endmill', cut: 'Upcut / Downcut', use: 'Profiling, pocketing, slotting' },
-  { material: 'Acrylic & Plastics', bestTool: 'Single Flute Endmill Upcut', cut: 'Single Flute Upcut', use: 'Clean chip evacuation, no melting' },
-  { material: 'Aluminium & Metals', bestTool: 'DLC Coated 2F Straight Endmill', cut: 'Spiral 2F/4F', use: 'High-speed aluminium milling' },
-  { material: '3D Carving & Moulds', bestTool: '2F Taper Ballnose', cut: 'Ball End Taper', use: 'Fine 3D relief, mould finishing' },
-  { material: 'Plywood & Laminates', bestTool: 'Compression Milling End Mill', cut: 'Compression', use: 'Clean top & bottom surface finish' },
-  { material: 'Jewellery & Fine Engraving', bestTool: 'Jewellery Engraving Bit (30°)', cut: 'V-Point 30°', use: 'Ultra-fine detail engraving' },
+  { material: 'Wood & MDF',              icon: '🪵', bestTool: '2F Spiral Copper Coated Endmill',  cut: 'Upcut / Downcut',   use: 'Profiling, pocketing, slotting' },
+  { material: 'Acrylic & Plastics',      icon: '🔷', bestTool: 'Single Flute Endmill Upcut',       cut: 'Single Flute Upcut',use: 'Clean chip evacuation, no melting' },
+  { material: 'Aluminium & Metals',      icon: '⚙️', bestTool: 'DLC Coated 2F Straight Endmill',  cut: 'Spiral 2F/4F',      use: 'High-speed aluminium milling' },
+  { material: '3D Carving & Moulds',     icon: '🗿', bestTool: '2F Taper Ballnose',               cut: 'Ball End Taper',    use: 'Fine 3D relief, mould finishing' },
+  { material: 'Plywood & Laminates',     icon: '📋', bestTool: 'Compression Milling End Mill',    cut: 'Compression',       use: 'Clean top & bottom surface finish' },
+  { material: 'Jewellery & Engraving',   icon: '💎', bestTool: 'Jewellery Engraving Bit (30°)',   cut: 'V-Point 30°',       use: 'Ultra-fine detail engraving' },
 ];
 
 export const STONE_TOOLS = [
-  { name: 'Tapered Stone Carving Bit', desc: 'For marble & granite fine carving', icon: '🪨' },
-  { name: 'Flat Stone Endmill', desc: 'Flat bottom stone profiling', icon: '🔩' },
-  { name: 'Conical Diamond Bit', desc: 'Diamond brazed for hard stone', icon: '💎' },
-  { name: 'Brazed Diamond Router', desc: 'Granite engraving & routing', icon: '⚙️' },
+  { name: 'Tapered Stone Carving Bit', desc: 'For marble & granite fine carving', icon: '🪨', color: '#8899AA' },
+  { name: 'Flat Stone Endmill',        desc: 'Flat bottom stone profiling',       icon: '🔩', color: '#C87D55' },
+  { name: 'Conical Diamond Bit',       desc: 'Diamond brazed for hard stone',     icon: '💎', color: '#4A90D9' },
+  { name: 'Brazed Diamond Router',     desc: 'Granite engraving & routing',       icon: '⚙️', color: '#6A5ACD' },
 ];
 
 export const SPARE_PARTS = [
-  { name: 'CNC Controllers', desc: 'DSP, Mach3, GRBL & Syntec controllers', icon: '🖥️' },
-  { name: 'Linear Guides & Ball Screws', desc: 'SBR, HGR rails & C7/C5 ball screws', icon: '📏' },
-  { name: 'Clamps & Work-Holding', desc: 'T-slot clamps, vices & fixture plates', icon: '🔧' },
-  { name: 'Water/Air-Cooled Spindles', desc: '1.5kW–3.5kW spindle motors', icon: '🌀' },
-  { name: 'Servo Motors & Drivers', desc: 'Closed-loop stepper & servo systems', icon: '⚡' },
+  { name: 'CNC Controllers',           desc: 'DSP, Mach3, GRBL & Syntec controllers',    icon: '🖥️', color: '#4A90D9' },
+  { name: 'Linear Guides & Ball Screws',desc: 'SBR, HGR rails & C7/C5 ball screws',      icon: '📏', color: '#C87D55' },
+  { name: 'Clamps & Work-Holding',     desc: 'T-slot clamps, vices & fixture plates',     icon: '🔧', color: '#F58220' },
+  { name: 'Water/Air-Cooled Spindles', desc: '1.5kW–3.5kW spindle motors',               icon: '🌀', color: '#6A5ACD' },
+  { name: 'Servo Motors & Drivers',    desc: 'Closed-loop stepper & servo systems',       icon: '⚡', color: '#D4AF37' },
 ];
 
 export const COLLETS = [
-  { name: 'ER 20 Collet Set', desc: 'Full range 1–13mm', tag: 'ER20' },
-  { name: 'ER 25 Collet Set', desc: 'Full range 1–16mm', tag: 'ER25' },
-  { name: 'ER 32 Collet Set', desc: 'Full range 2–20mm', tag: 'ER32' },
-  { name: 'ER 20 A Chuck Nut', desc: 'Standard & UM type', tag: 'ER20A' },
+  { name: 'ER 20 Collet Set',   desc: 'Full range 1–13mm',        tag: 'ER20'   },
+  { name: 'ER 25 Collet Set',   desc: 'Full range 1–16mm',        tag: 'ER25'   },
+  { name: 'ER 32 Collet Set',   desc: 'Full range 2–20mm',        tag: 'ER32'   },
+  { name: 'ER 20 A Chuck Nut',  desc: 'Standard & UM type',       tag: 'ER20A'  },
   { name: 'ER 25 UM Chuck Nut', desc: 'Ultra-mini precision nut', tag: 'ER25UM' },
   { name: 'ER 32 UM Chuck Nut', desc: 'Ultra-mini precision nut', tag: 'ER32UM' },
-  { name: '4" Nylon Brush (Shank)', desc: 'Max RPM 4500, shank type', tag: 'BRUSH' },
+  { name: '4" Nylon Brush',     desc: 'Max RPM 4500, shank type', tag: 'BRUSH'  },
+];
+
+export const WHY_US = [
+  { icon: '🏭', title: 'Ready Stock in Jaipur',    desc: 'No waiting — 5000+ tools available for same-day dispatch from Sodala, Jaipur.' },
+  { icon: '🎯', title: '200+ Size Combinations',   desc: 'From Ø2mm to Ø12mm across 19 categories — the widest local selection.' },
+  { icon: '💬', title: 'Direct WhatsApp Ordering', desc: 'Message Mukesh ji directly. Get price, confirm size, and order in minutes.' },
+  { icon: '🔬', title: 'Genuine Carbide Quality',  desc: 'Solid carbide, TCT, DLC & copper-coated tools — precision ground to spec.' },
 ];
